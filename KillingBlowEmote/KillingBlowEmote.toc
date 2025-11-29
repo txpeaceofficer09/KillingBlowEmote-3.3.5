@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: KillingBlowEmote
+## Notes: Do a random emote to enemy players in BGs when you get the killing blow on them.
+## Author: SoonBeSteak <Frostmourne>
+## Version: 1.0.6
+Core.lua
